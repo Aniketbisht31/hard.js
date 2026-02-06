@@ -2,7 +2,7 @@
 
 #  hard.js
 
-A lightweight reactive JavaScript runtime inspired by SolidJS that updates only the DOM elements affected by state changes — without using a Virtual DOM.
+A lightweight reactive JavaScript runtime inspired by SolidJS that updates only the DOM elements affected by state changes without using a Virtual DOM.
 
 ---
 
